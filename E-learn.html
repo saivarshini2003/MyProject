@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-learn</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+<style>
+    *{
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        scroll-behavior: smooth;
+        font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+
+    }
+    section{
+        padding: 80px 10%;
+        text-align: center;
+    }
+    header{
+        display:flex ;
+        justify-content: space-between;
+        align-items: center;
+        padding: 20px 10%;
+        background-color: rgb(226, 39, 148);
+        color: white;
+        position: sticky;
+        top: 0;
+        z-index: 1000;
+    }
+   
+    .logo{
+        font-size: 30px;
+        font-weight: bold;
+        animation: slideUp 2s ease-in-out;
+    }
+    @keyframes fadein{
+        from{opacity: 0; transform : translateY(-30px);}
+        to{opacity: 1; transform : translate(0);}
+    }
+    nav ul{
+        list-style: none;
+        display: flex;
+        gap: 25px;
+    }
+    nav a{
+        color: white;
+        font-weight: bold;
+        text-decoration: none;
+        position: relative;
+    }
+    .btn{
+        background-color: white;
+        color: rgb(226, 39, 148);
+        padding: 8px 15px;
+        border-radius: 20px;
+    }
+    .btn:hover{
+        background-color:rgb(226, 39, 148);
+        color:white
+    }
+    #menu-toggle{
+        display: none;
+    }
+    .menu-icon{
+        font-size: 25px;
+        cursor: pointer;
+        position:absolute;
+        top: 50%;
+        right: 20px;
+        transform: translateY(-20px);
+        display: none;
+        padding: 10px 0;
+    }
+    
+    .nav-links a::after{
+        content: '';
+        height: 2px;
+        background-color: white;
+        width: 0px;
+        position: absolute;
+        left: 0;
+        bottom: -5px;
+    }
+    .nav-links a:hover::after{
+        width: 100%;
+    }
+
+    @keyframes fadeIn{
+        from{opacity: 0;transform: translateX(-20px);}
+        to{opacity: 1;transform: translateX(0);}
+    }
+    @keyframes slideUp{
+        from{opacity: 0;transform: translateY(50px);}
+        to{opacity: 1;transform: translateY(0);}
+    }
+    .hero{
+        height: 100vh;
+        background: linear-gradient(rgb(0,0,0,0.6),rgb(0,0,0,0.6)),url('ebg.jpg') no-repeat center center/cover;
+        color: white;
+        display: flex;
+        justify-content: center;
+        text-align: center;
+        align-items: center;
+        padding: 0 20%;
+        animation: slideUp 1s ease;
+        transition: 0.3s;
+    }
+    .hero h2{
+        font-size:50px;
+        margin-bottom: 20px;
+    }
+    .hero p{
+        font-size: 25px;
+        margin-bottom: 20px;
+    }
+    .cards{
+        display: grid;
+        grid-template-columns: repeat(auto-fit,minmax(250px,1fr));
+        gap: 30px;
+    }
+    .card{
+        background-color: white;
+        padding: 30px;
+        border-radius: 15px;
+        box-shadow: 0 8px 20px rgb(50,50,50);
+    }
+    .card:hover{
+        transform: translateY(-10px);
+    }
+    #contact{
+            text-align: center;
+        }
+        .social-icons{
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin-bottom: 20px;
+        }
+        .social-icons a{
+            color: white;
+            background-color:rgb(226, 39, 148);
+            padding: 10px;
+            border-radius: 50%;
+            font-size: 20px;
+        }
+        .social-icons a:hover{
+            background-color: rgb(199, 162, 88);
+        }
+        * {box-sizing: border-box}
+        .sign{
+            width: 100%;
+            text-align: center;
+            align-items: center;
+            border: black;
+            background: white;
+        }
+        footer{
+            text-align: center;
+            background-color: rgb(226, 39, 148);
+            color: white;
+            padding: 20px;
+            font-family: Arial, Helvetica, sans-serif;
+
+        }
+/* Full-width input fields */
+
+  input[type=text], input[type=password] {
+  width: 50%;
+  padding:10px;
+  margin: 5px 0 32px 0;
+  justify-content: center;
+  display: inline-block;
+  border: black;
+  background: #f1f1f1;
+  align-items: center;
+  float: center;
+}
+
+input[type=text]:focus, input[type=password]:focus {
+  background-color: #ddd;
+  outline-color: black;
+  justify-content: center;
+  align-items: center;
+}
+
+hr {
+  border: 1px solid #f1f1f1;
+  margin-bottom: 25px;
+  margin-left:25px ;
+}
+
+/* Set a style for all buttons */
+button {
+  
+  background-color: #04AA6D;
+  color: white;
+  padding: 14px 20px;
+  margin: 10px 0;
+  border: none;
+  cursor: pointer;
+  width: 50%;
+  opacity: 0.9;
+  justify-content: center;
+  align-items: center;
+}
+
+button:hover {
+  opacity:1;
+}
+
+/* Extra styles for the cancel button */
+.cancelbtn {
+  padding: 14px 20px;
+  background-color: #f51212;
+  justify-content: center;
+  align-items: center;
+ 
+}
+
+/* Float cancel and signup buttons and add an equal width */
+.cancelbtn, .signupbtn {
+  float: left;
+  width: 50%;
+}
+.width{
+    width: 50%;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+    display:contents;
+    float:center;
+
+}
+.container:hover{
+    opacity: 0.5;
+
+}
+
+/* Add padding to container elements */
+.container {
+  padding: 10px;
+  width: 50%;
+  height: 30%;
+  margin-left: 300px;
+  border:5px  solid rgb(85, 75, 75) ;
+  border-radius: 20px ;
+  align-items: center;
+  justify-content: center;
+ 
+
+
+}
+
+/* Clear floats */
+.clearfix::after {
+  content: "";
+  clear: both;
+  display: table;
+  width: 50%;
+  height: 50%;
+}
+
+/* Change styles for cancel button and signup button on extra small screens */
+@media screen and (max-width: 300px) {
+  .cancelbtn, .signupbtn {
+    width: 50%;
+  }
+}
+
+
+
+
+@media(max-width:900px)
+    {
+    .nav-links{
+        display: none;
+        flex-direction: column;
+        position: absolute;
+        top: 60px;
+        left: 0px;
+        background-color: blue;
+        width: 100%;
+        text-align: center;
+    }
+}
+
+</style>
+<body>
+    <header>
+
+        <div class="logo"><i class="fa-brands fa-joomla"></i>
+            E-Learn</div>
+            
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#about us">About us</a></li>
+                    <li><a href="#courses">Courses</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                    <li><a href="#sign up" class="btn">Sign up</a></li>
+                    </li>
+                </ul>
+            </nav>
+            
+    </header>
+
+    <!-- Hero -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h2>Learn Anytime Everywhere</h2>
+            <p>Master new skills with curated content and expected instructors</p>
+            <a href="#courses" class="btn" style="text-decoration: none;">Explore Now</a>
+        </div>
+    </section>
+    <!-- About -->
+    <section class="abouts" id="about us">
+        <div class="about">
+            <h2 style="font-family: Arial, Helvetica, sans-serif; text-align: center; margin-bottom: 20px;"><i class="fa-solid fa-address-card" style="color: rgb(226, 39, 148);"></i>  About Us</h2>
+        <div class="about">
+            
+            <p style="font-family: Arial, Helvetica, sans-serif; font-size: 15px;">We are here for you to provide a good learning website to learn and study well</p></div>
+       </section>
+       <!-- Courses -->
+       <section class="section" id="courses">
+        <h2 style="margin-bottom: 20px;"><i class="fa-brands fa-studiovinari"  style="color:rgb(226, 39, 148) ;"></i>  Our popular courses</h2>
+        <div class="cards">
+            <div class="card">
+                <h3>Web development</h3><br>
+                <p>Web development is the process of creating, building, and maintaining websites and web applications.</p>
+            </div>
+            <div class="card">
+                <h3>Python</h3><br>
+                <p>Python is a high-level, general-purpose programming language. Its design philosophy emphasizes code readability with the use of significant indentation.</p>
+                
+            </div>
+            <div class="card">
+                <h3>Front-end Basics</h3><br>
+                <p>Front-end Development is the development or creation of a user interface using some markup languages and other tools.</p>
+                
+            </div>
+        </div>
+       </section>
+
+       <!-- Contact -->
+       <section id="contact">
+        <h2 style="margin-bottom: 20px;"><i class="fa-solid fa-user" style="color: rgb(226, 39, 148);"></i> Contact us</h2><br>
+        <div class="social-icons">
+            <p><i class="fa-solid fa-envelope" style="color: rgb(226, 39, 148); margin-bottom: 10px;"></i><br>Sai@gmail.com</p><br>
+            <p><i class="fa-solid fa-phone" style="color: rgb(226, 39, 148); margin-bottom: 10px;"></i><br>9876543210</p><br>
+            <p><i class="fa-brands fa-linkedin" style="color: rgb(226, 39, 148); margin-bottom: 10px;"></i><br>SaiVarshini Balamurugan</p>
+            <!-- <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+            
+            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+           
+            <a href="#"><i class="fa-brands fa-facebook"></i></a>
+             -->
+        </div>
+       </section>
+
+       <!-- Sign up -->
+       <section class="sign up" id="sign up">
+        <div class="sign">
+       <div class="container">
+        <h1 style="margin-bottom: 20px; font-size:xx-large;"> <i class="fa-solid fa-right-to-bracket" style="color:  rgb(226, 39, 148) ;"></i>  Sign Up</h1>
+        <p style="font-size:large"> To fill in this form to create an account.</p>
+        <hr>
+        <div class="width">
+        <label for="email" style="width: 50%;"><b>Email</b></label><br>
+        <input type="text" placeholder="Enter Email" name="email" required><br>
+    
+        <label for="psw" style="width: 50%;"><b>Password</b></label><br>
+        <input type="password" placeholder="Enter Password" name="psw" required><br>
+    
+        <label for="psw-repeat" style="width: 50%;"><b>Repeat Password</b></label><br>
+        <input type="password" placeholder="Repeat Password" name="psw-repeat" required><br>
+    
+        <label>
+          <input type="checkbox" checked="checked" name="remember" style="margin-bottom:15px"> Remember me
+        </label>
+        </div>
+    
+        <p>By creating an account you agree to our <a href="#" style="color:dodgerblue">Terms & Privacy</a>.</p>
+    
+        <div class="clearfix">
+          <button type="button" class="cancelbtn">Cancel</button>
+          <button type="submit" class="signupbtn">Sign Up</button>
+        </div>
+      </div>
+        </div>
+    
+       </section>
+       
+       <!-- The Modal (contains the Sign Up form) -->
+       
+    <footer>
+        
+         <i class="fa-brands fa-searchengin"></i> E-Learn 2025.All Rights Reserved.
+       
+    </footer>
+</body>

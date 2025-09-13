@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopping Mart</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+<style>
+    .Nav{
+        background-color:palevioletred;
+        height: 60px;
+        width: 100%;
+        position: relative;
+
+    }
+    .nav-links{
+        list-style-type: none;
+        display: flex;
+        gap: 20px;
+        font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        font-size: 20px;
+        position: absolute;
+        left: 500px;
+        top: 1opx;
+    }
+    a{
+        text-decoration: none;
+        color: black;
+        padding: 10px 20px;
+
+    }
+    .logo{
+        display: flex;
+        position: absolute;
+        left:10px;
+        gap: 10px;
+        
+        
+    
+    }
+    .name{
+        font-size: 25px;
+        font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    }
+    a:hover{
+        border-bottom: 4px  solid black;
+    }
+    .intro{
+        font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        margin-top: 150px;
+        margin-left: 30px;
+    }
+    .bt{
+        background-color: palevioletred;
+        padding: 15px;
+        color: black;
+        border-radius: 30px;
+
+    }
+    .img{
+        width: 550px;
+        height: 500px;
+        float: right;
+      
+    }
+    .new{
+        text-align: center;
+        font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        font-weight: bold;
+        font-size: 50px;
+        text-decoration: underline red;
+    }
+    .card{
+        width: 300px;
+        height: 400px;
+        box-shadow: 3px 3px 3px 3px rgb(34, 34, 33);
+        border-radius: 5%;
+        margin-left: 10px;
+        position: relative;
+    }
+    .cardimg{
+        width:250px;
+        height: 180px;
+        padding: 10px;
+
+    }
+    .card h1{
+        font-size: 20px;
+        font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        text-align: center;
+    }
+    .card p{
+        font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        font-size: 15px;
+        opacity: 0.6;
+        padding-left: 10px;
+        padding: 10px;
+
+    }
+    .rating{
+        color:goldenrod;
+        padding-left: 10px;
+        padding: 10px;
+    }
+    .bts{
+        display: flex;
+        gap: 120px;
+    }
+    .bt1{
+        border: none;
+        background-color: green;
+        color: white;
+        border-radius: 30px;
+        margin-left: 10px;
+        
+    }
+    .bt2{
+        border: none;
+        background-color: palevioletred;
+        color: black;
+        border-radius: 30px;
+        margin-left: 10px;
+        
+
+    }
+    .grid-container{
+        display: grid;
+        grid-template-columns: repeat(auto-fit,minmax(250px,1fr));
+        gap: 50px;
+
+    }
+    .card img:hover{
+        transform: scale(1.1);
+        opacity: 0.8;
+    }
+</style>
+<body>
+    <header>
+        <div class="Nav">
+            <div class="logo">
+                <i class="fa-solid fa-bag-shopping"  style="color:rgb(12, 10, 6); font-size: 30px; margin-top: 20px;"></i>
+                <p class="name">My Shop</p>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#">Home</a></li>
+                <li><a href="#new arrivals">New arrivals</a></li>
+                <li><a href="#">Shop</a></li>
+                <li><a href="#">Contact</a></li>
+                <li><a href="#"><i class="fa-solid fa-cart-plus" style="color:rgb(9, 15, 15);"></i></a></li>
+    
+            </ul>
+        </div> 
+    </header>
+    <section style="overflow: auto;">
+        <div class="intro" style="float: left;" >
+            <h1 style="font-size: 50px;">Buy Your <span style="color:palevioletred;">Favourites</span></h1>
+            <p>Shop your favourite dresses and things at affordble price <br>This items are at very low cost.</p>
+            <button class="bt">Shop now</button>
+        </div>
+        <div>
+
+            <img src="shop1.png" alt="Shopping girl" class="img">
+        </div>
+    </section>
+    <section>
+        <h1 class="new">New Arrivals</h1>
+        <div class="grid-container">
+            <div class="card">
+                <img src="shop2.jpg" alt="Dress picture" width="300" class="cardimg">
+                <h1>Trendy collections</h1>
+                <p>Price:$500</p>
+                <div class="rating">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-regular fa-star"></i>
+                </div><br>
+                <div class="bts">
+                    <button class="bt1">Buy Now</button>
+                    <button class="bt2">Add To Cart</button>
+                </div>
+            </div>
+            <div class="card">
+                <img src="shop4.jpg" alt="Dress picture" width="300" class="cardimg">
+                <h1>Trendy Shoe items</h1>
+                <p>Price:$500</p>
+                <div class="rating">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-regular fa-star"></i>
+                </div><br>
+                <div class="bts">
+                    <button class="bt1">Buy Now</button>
+                    <button class="bt2">Add To Cart</button>
+                </div>
+            </div>
+            <div class="card">
+                <img src="shop3.jpg" alt="Dress picture" width="300" class="cardimg">
+                <h1>Trendy watch collection</h1>
+                <p>Price:$500</p>
+                <div class="rating">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-regular fa-star"></i>
+                </div><br>
+                <div class="bts">
+                    <button class="bt1">Buy Now</button>
+                    <button class="bt2">Add To Cart</button>
+                </div>
+            </div>
+            <div class="card">
+                <img src="shop5.jpg" alt="Dress picture" width="300" class="cardimg">
+                <h1>Grocery items</h1>
+                <p>Price:$500</p>
+                <div class="rating">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-regular fa-star"></i>
+                </div><br>
+                <div class="bts">
+                    <button class="bt1">Buy Now</button>
+                    <button class="bt2">Add To Cart</button>
+                </div>
+            </div>
+            <div class="card">
+                <img src="shop6.jpg"Dress picture" width="300" class="cardimg">
+                <h1>Accessories</h1>
+                <p>Price:$500</p>
+                <div class="rating">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-regular fa-star"></i>
+                </div><br>
+                <div class="bts">
+                    <button class="bt1">Buy Now</button>
+                    <button class="bt2">Add To Cart</button>
+                </div>
+            </div>
+            <div class="card">
+                <img src="shop12.jpg"alt="picture" width="300"  class="cardimg">
+                <h1>Makeup products</h1>
+                <p>Price:$500</p>
+                <div class="rating">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-regular fa-star"></i>
+                </div><br>
+                <div class="bts">
+                    <button class="bt1">Buy Now</button>
+                    <button class="bt2">Add To Cart</button>
+                </div>
+            </div>
+            <div class="card">
+                <img src="shop8.jpg" alt="Dress picture" width="300" class="cardimg" >
+                <h1>Furnitures</h1>
+                <p>Price:$500</p>
+                <div class="rating">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-regular fa-star"></i>
+                </div><br>
+                <div class="bts">
+                    <button class="bt1">Buy Now</button>
+                    <button class="bt2">Add To Cart</button>
+                </div>
+            </div>
+            <div class="card">
+                <img src="shop9.jpg" alt="Dress picture" width="300" class="cardimg">
+                <h1>Decorative-items</h1>
+                <p>Price:$500</p>
+                <div class="rating">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-regular fa-star"></i>
+                </div><br>
+                <div class="bts">
+                    <button class="bt1">Buy Now</button>
+                    <button class="bt2">Add To Cart</button>
+                </div>
+            </div>
+        </div>
+    </section>
+</body>
+</html>

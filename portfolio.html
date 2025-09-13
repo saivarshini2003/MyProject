@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+<style>
+    body{
+        font-family: Arial, Helvetica, sans-serif;
+        margin: 0;
+        padding: 0;
+        background-color: whitesmoke;
+        color: black;
+    }
+    h1,h2{
+        text-align: center;
+    }
+    section{
+        padding: 60px 20%;
+    }
+    .Nav{
+        background-color:rgb(22, 22, 22);
+        height: 60px;
+        width: 100%;
+        position: relative;
+
+    }
+   
+    .nav-links{
+        list-style-type: none;
+        display: flex;
+        gap: 20px;
+        color:orange;
+        font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        font-size: 20px;
+        position: absolute;
+        left: 500px;
+        top: 1opx;
+
+
+    }
+    a{
+        text-decoration: none;
+        color:orange;
+        padding: 10px 20px;
+
+    }
+    a:hover{
+        border-bottom: 4px  solid orange;
+    }
+    .logo{
+        display: flex;
+        position: absolute;
+        left:10px;
+        gap: 10px;
+        
+    
+    }
+    .name{
+        font-size: 25px;
+        font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    }
+    /* a:hover{
+        border-bottom: 4px red;
+    } */
+    #menu-toggle{
+        display: none;
+    }
+    .menu-icons{
+        font-size: 25px;
+        cursor: pointer;
+        position: absolute;
+        top: 50%;
+        right: 20px;
+        transform: translateY(-50%);
+        display: none; 
+        color: orange;
+        background-repeat: no-repeat;
+
+    } 
+    /* .intro{
+        font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        margin-top: 150px;
+        margin-left: 30px;
+        text-decoration: solid;
+        text-shadow: none;
+        animation-direction: alternate;
+    } */
+     
+     
+     
+
+    
+    
+    .hero{
+        background-image: url(portfoliobg.jpg);
+        height: 100vh;
+        background-size: cover;
+        background-position: center;
+        flex-direction: column;
+        animation-duration: 4s;
+        text-align: center;
+        display: flex;
+        flex-direction: column;
+        /* margin-top: 20px; */
+    }
+    .hero h1{
+        font-family: Arial, Helvetica, sans-serif;
+        font-size: 50px;
+        text-align: center;
+        color:black;
+        align-items: center;
+        animation: fadein 3s ease-in-out;
+        padding-top:200px;
+        
+    }
+    .hero p{
+        font-family: Arial, Helvetica, sans-serif;
+        font-size: 25px;
+        color: black;
+        text-align: center;
+        margin-top: 20px;
+        animation: fadein 3s ease-in-out;
+       
+        
+    }
+    
+    @keyframes fadein{
+        from{opacity: 0; transform : translateY(-30px);}
+        to{opacity: 1; transform : translate(0);}
+    }
+    
+    .about{
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 30px;
+        }
+        .about img{
+            width: 200px;
+            height: 200px;
+            border-radius: 50%;
+        }
+        .about-text{
+            max-width: 500px;
+        }
+        
+        .skills-section {
+      max-width: 600px;
+      margin: auto;
+    }
+
+    h2 {
+      text-align: center;
+      margin-bottom: 30px;
+    }
+
+    .skill {
+      margin-bottom: 20px;
+    }
+
+    .skill-name {
+      font-weight: bold;
+      margin-bottom: 5px;
+    }
+
+    .skill-bar {
+      background: #ddd;
+      border-radius: 10px;
+      overflow: hidden;
+    }
+
+    .skill-level {
+      height: 20px;
+      color: white;
+      line-height: 30px;
+      border-radius: 0%;
+      
+     
+      background-color: #4CAF50;
+      width: 0;
+      padding-left: 10px;
+      transition: width 1s ease-in-out;
+      animation: fillBar 2s ease-in-out forwards;
+    }
+    .skill-progress {
+      height: 100%;
+      line-height: 20px;
+      padding-left: 10px;
+      color: #fff;
+      font-size: 0.9em;
+      border-radius: 20px;
+      animation: fillBar 2s ease-in-out forwards;
+    }
+    @keyframes fillBar {
+      from { width: 0; }
+    }
+
+    /* Sample widths */
+    .html { width: 90%; }
+    .css { width: 80%; background-color: #2196F3; }
+    .javascript { width: 70%; background-color: #f0ad4e; }
+    .python { width: 85%; background-color: #6f42c1; }
+        
+
+        .projects{
+            display: grid;
+            grid-template-columns: repeat(auto-fit,minmax(300px,1fr));
+            gap: 20px;
+            text-align: center;
+        
+        }
+        .project-card{
+            background-color: white;
+            padding: 15px;
+            box-shadow: 0 4px 8px rgb(39,38,38);
+            border-radius: 10px;
+        }
+        .project-card img{
+            width: 100%;
+            height: 500px;
+            border-radius: 10px;
+
+        }
+        .project-card:hover{
+            transform: scale(1.05);
+        }
+        #contact{
+            text-align: center;
+        }
+        .social-icons{
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+        }
+        .social-icons a{
+            color: white;
+            background-color: red;
+            padding: 10px;
+            border-radius: 50%;
+            font-size: 20px;
+        }
+        .social-icons a:hover{
+            background-color: rgb(199, 162, 88);
+        }
+        footer{
+            text-align: center;
+            background-color: rgba(14, 12, 12, 0.76);
+            color: white;
+            padding: 20px;
+            font-family: Arial, Helvetica, sans-serif;
+
+        }
+        
+        
+
+    @media(max-width:900px)
+    {
+        .nav-links{
+            display: none;
+            flex-direction: column;
+            position: absolute;
+            top: 60px;
+            left: 0px;
+            background-color: white;
+            width: 100%;
+            text-align: center;
+            box-shadow: 0 4px 6px rgb(140,13,139);
+
+        }
+        .menu-icons{
+            display: block;
+        }
+        #menu-toggle:checked ~ .nav-links{
+            display: flex;
+        }
+        }
+        
+
+</style>
+<body>
+    <header>
+        <div class="Nav">
+            <div class="logo">
+                <i class="fa-duotone fa-solid fa-user"  style="color:rgb(245, 162, 8); font-size: 20px; margin-top: 30px;"></i>"
+                <p class="name" style="color: white;">My Portfolio</p>
+            </div>
+            <!-- <input type="checkbox" id="menu-toggle">
+            <label for="menu-toggle" class="menu-icons">
+                <i class="fas fa-bars"></i>     
+            </label> -->
+            <input type="checkbox" id="menu-toggle">
+            <label for="menu-toggle" class="menu-icons">
+                <i class="fas fa-bars" style="color: orange;"></i>
+            </label>
+            <ul class="nav-links">
+
+                <li><a href="#">Home</a></li>
+                <li><a href="#about me">About me</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact"><i class="fa-solid fa-phone" style="color:rgb(238, 138, 8)"></i></a></li>
+            </ul>
+        </div> 
+    </header>
+    <!-- Hero -->
+    <section class="hero">
+        <h1>Welcome to my Portfolio</h1>
+        <p>I am a passionate web developer</p>
+        
+    </section>
+       <!-- Aboutme -->
+       <section id="about me">
+        <h2 style="font-family: Arial, Helvetica, sans-serif; text-align: center;">About me</h2>
+        <div class="about">
+            <img src="about1.jpg" alt="profile">
+            <p style="font-family: Arial, Helvetica, sans-serif; font-size: 15px;">Hello i am a creative web developer. I specialize in front-end technologies like Html,Css,Javascript and Python</p>
+        </div>
+       </section>
+       <!-- Skills -->
+       <section id="skills">
+        <h2 style="font-family: Arial, Helvetica, sans-serif; text-align: center;"> My Skills</h2>
+        <div class="skills-section">
+            
+        
+            <div class="skill">
+              <div class="skill-name">HTML</div>
+              <div class="skill-bar">
+                <div class="skill-level html"><div class="skill-progress">90%</div></div>
+              </div>
+            </div>
+        
+            <div class="skill">
+              <div class="skill-name">CSS</div>
+              <div class="skill-bar">
+                <div class="skill-level css"><div class="skill-progress">80%</div></div>
+              </div>
+            </div>
+        
+            <div class="skill">
+              <div class="skill-name">JavaScript</div>
+              <div class="skill-bar">
+                <div class="skill-level javascript"><div class="skill-progress">70%</div></div>
+              </div>
+            </div>
+        
+            <div class="skill">
+              <div class="skill-name">Python</div>
+              <div class="skill-bar">
+                <div class="skill-level python"><div class="skill-progress">85%</div></div>
+              </div>
+            </div>
+          </div>
+    </div>
+       </section>
+       <!-- Projects -->
+       <section id="projects">
+        <h2>My Projects</h2>
+        <div class="projects">
+            <div class="project-card">
+                <img src="port1.jpg" alt="project-1">
+                <h3>Project-1</h3>
+            </div>
+            <div class="project-card">
+                <img src="port2.jpg" alt="project-2">
+                <h3>Project-2</h3>
+            </div>
+        </div>
+       </section>
+       <!-- Contact -->
+       <section id="contact">
+        <h2>Contact us</h2>
+        <div class="social-icons">
+            <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+            <a href="#"><i class="fa-brands fa-twitter"></i></a>
+            <a href="#"><i class="fa-brands fa-facebook"></i></a>
+        </div>
+       </section>
+       <footer>
+        &copy; 2025 My Portfolio. All Rights Reserved.
+       </footer>     
+       
+</body>
+</html>
